@@ -5,7 +5,7 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "Terminus:size=14:antialias=true:autohint=true";
+static char *font = "Terminus:size=8:antialias=true:autohint=true";
 static char *font2[] = { "NotoColorEmoji:size=14:antialias=true:autohint=true" };
 static int borderpx = 2;
 
